@@ -1,0 +1,23 @@
+#formulario {
+    width: calc(100% - 80px);
+    padding: 20px;
+    margin: 20px;
+  }
+  .row {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+  }
+  .titulo {
+    width: 40%;
+    font-size: 25px;
+  }
+  .control {
+    width: 60%;
+  }
+  .boton {
+    margin-top: 20px;
+    width: 45%;
+  }
+  

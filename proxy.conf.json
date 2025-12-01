@@ -1,0 +1,8 @@
+{
+    "/mascota":{
+        "target": "http://3.141.106.142:9800",
+        "secure": false,
+        "logLever": "debug",
+        "changeOrigin":true
+    }
+}

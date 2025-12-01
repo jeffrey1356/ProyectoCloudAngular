@@ -1,0 +1,14 @@
+table {
+    width: calc(100% - 40px);
+    margin: 20px;
+    td {
+      padding: 3px;
+      border: 1px solid black;
+    }
+  }
+  
+  thead td {
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+  }
+  

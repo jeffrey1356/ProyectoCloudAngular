@@ -1,0 +1,22 @@
+<h3>Listado Personajes</h3>
+<table>
+  <thead>
+    <tr>
+      <td>id</td>
+      <td>nombre</td>
+      <td>raza</td>
+      <td>borrar</td>
+    </tr>
+  </thead>
+  <tbody>
+@for(m of mascota; track m.id) {
+  <tr>
+    <td>{{m.id}}</td>
+    <td>{{m.nombre}}</td>
+    <td>{{m.raza}}</td>
+    <td><button (click)="borrarMascota(m.id)">Borrar</button></td>
+  </tr>
+}
+</tbody>
+</table>
+
